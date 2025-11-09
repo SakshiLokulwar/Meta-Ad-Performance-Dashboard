@@ -140,8 +140,8 @@ Shift budget to **Video** and **Story** ads for higher ROI.
 ## 👩‍💻 Author
 **Sakshi Lokulwar**  
 📧 [sakshilokulwar@gmail.com](mailto:sakshilokulwar@gmail.com)  
-🌐 [LinkedIn](https://www.linkedin.com/in/your-profile)  
-💼 GitHub: [github.com/sakshilokulwar](https://github.com/sakshilokulwar)
+🌐 [LinkedIn](https://www.linkedin.com/in/sakshi-lokulwar-82ba7a255/)  
+💼 GitHub: [github.com/sakshilokulwar](https://github.com/SakshiLokulwar/)
 
 ---
 
